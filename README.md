@@ -57,11 +57,11 @@ The NOP version adds 1 NOP after the loads, 3 after `sub` and 3 after `add` (7 t
 
 Forwarding (`instr2.mem`): `fwd_a = 10` and `fwd_b = 01 / 10` show the forwarded operands.
 
-![Forwarding waveform](images/forwarding_waveform.png)
+![Forwarding waveform](images/nonop.png)
 
 NOPs (`instr2_nop.mem`): `fwd_a` and `fwd_b` stay `00`.
 
-![NOP waveform](images/nop_waveform.png)
+![NOP waveform](images/yesnop.png)
 
 ### Results
 
